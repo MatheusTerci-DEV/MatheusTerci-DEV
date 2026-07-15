@@ -7,7 +7,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na UNIP**, com foco em
 * 🎓 Cursando Análise e Desenvolvimento de Sistemas
 * 💻 Foco em desenvolvimento back-end com C# e .NET
 * 🗄️ Interesse em APIs, banco de dados e integração de sistemas
-* 🐍 Python: fundamentos concluídos
+* 🐍 Python: Mundo 1 Concluido 
 * 🌐 JavaScript: em andamento
 * 🏭 Experiência profissional em ambiente industrial, com contato com WIS, SAP e coletores de dados
 
