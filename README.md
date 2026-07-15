@@ -1,16 +1,40 @@
-## Hi there 👋
+# Olá, eu sou Matheus Terci 👋
 
-<!--
-**MatheusTerci-DEV/MatheusTerci-DEV** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na UNIP**, com foco em desenvolvimento back-end. Estou construindo minha experiência por meio de projetos acadêmicos e estudos práticos, buscando minha primeira oportunidade profissional em tecnologia.
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 Cursando Análise e Desenvolvimento de Sistemas
+* 💻 Foco em desenvolvimento back-end com C# e .NET
+* 🗄️ Interesse em APIs, banco de dados e integração de sistemas
+* 🐍 Python: fundamentos concluídos
+* 🌐 JavaScript: em andamento
+* 🏭 Experiência profissional em ambiente industrial, com contato com WIS, SAP e coletores de dados
+
+## Tecnologias e ferramentas
+
+* **Back-end:** C#, .NET 8, ASP.NET Core e Entity Framework Core
+* **Banco de dados:** Microsoft SQL Server e SQLite
+* **APIs e testes:** REST e Swagger
+* **Em aprendizado:** Python e JavaScript
+* **Conceitos:** Programação Orientada a Objetos e modelagem de banco de dados
+
+## Projeto acadêmico
+
+### Sistema de Controle de Estoque — API Back-end
+
+Projeto desenvolvido em equipe para controlar produtos, endereços, notas fiscais e movimentações de estoque.
+
+No back-end, trabalhei com:
+
+* criação de endpoints REST;
+* integração com SQL Server;
+* relacionamentos e migrations com Entity Framework Core;
+* operações de entrada e saída de materiais;
+* testes dos endpoints pelo Swagger.
+
+O código e a documentação serão publicados em um repositório próprio.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/matheus-terci-9075a5325/)
